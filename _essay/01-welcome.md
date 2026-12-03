@@ -19,7 +19,7 @@ I don't know!
 
 Just follow the plan, as detailed in the below image.{% include essay/feature/aside.html text="Below image credits: The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection, The New York Public Library. 'Group farm plan writing meeting. Weld County, Colorado' The New York Public Library Digital Collections. [https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003](https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003)" %}
 
-{% include essay/feature/image-gallery.html objectid="artifact003" caption="The tool tool tool " 
+{% include essay/feature/image-gallery.html objectid="artifact003" caption="The tool tool tool" 
 title="title place holder source="The New York Public Library Digital Collections" sourcelink="https://archive.org/download/kp-developed-35mm/kp-segate-storage.JPG"
 alt="Seagate Harddrive"%}
 
@@ -30,13 +30,6 @@ alt="Seagate Harddrive"%}
 
 {% include essay/feature/image-gallery.html
    objectid="artifact003;artifact013;artifact025" %}
-
-
-
-
----
-## add a button
-{% include essay/feature/cta.html text="Use This Template →" link="https://github.com/new?template_name=cb-essay&template_owner=CollectionBuilder" description="Ready to start your own CB-Essay project?" %}
 
 
 
