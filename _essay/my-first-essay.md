@@ -9,6 +9,14 @@ This is my first essay using CB-Essay. I can write in **Markdown** with _formatt
 
 Here's a paragraph with a [link](https://example.com).
 
+## Test - Kayla's Entries 
+
+mediaartifact002
+
+{% include essay/feature/image-gallery.html
+   objectid="mediaartifact002;mediaartifact003;mediaartifact004" %}
+
+
 ## Another Section
 
 - Bullet points work
