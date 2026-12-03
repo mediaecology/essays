@@ -14,6 +14,10 @@ this will be info about what I asked of the seminar and how our ideas developed 
 
 this is set up for each essay. I'll write this similar to how special issue of a journal previews each of the essays
 
+{% include essay/feature/aside.html
+   objectid="artifact020"
+   text="wall of cassettes" %}
+
 
 
 ## How to Navigate
