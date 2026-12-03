@@ -24,7 +24,7 @@ Second panel text.
 
 The **immersive layout** fills the full viewport with a pinned image. Panels float over it in frosted cards. Scroll slowly and watch the panel fade in when it crosses the trigger line.
 
-{% include essay/feature/scrolly-media.html objectid="demo_001" alt="Administration Building, University of Idaho, ca. 1910" %}
+{% include essay/feature/scrolly-media.html objectid="artifact002" alt="trial" %}
 
 **Left panel** is the default. The card appears on the left side of the frame with a light semi-transparent background.
 
