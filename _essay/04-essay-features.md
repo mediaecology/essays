@@ -60,8 +60,8 @@ Collection items can appear in asides with thumbnails.{% include essay/feature/a
 **Copy this:**
 ```liquid
 {% raw %}{% include essay/feature/aside.html
-   objectid="demo_001"
-   text="Context about this item" %}{% endraw %}
+   objectid="mediaartifact001"
+   text="this is a camera" %}{% endraw %}
 ```
 {: .copy-code}
 
