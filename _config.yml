@@ -85,7 +85,7 @@ exhibit-creator: dcnb
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4K4G_tRplbDNwOLAn3b-MPafHjbXWNX6MaYgZlYI9G_pmSkivGOwUIIo-m4RI8P8a7EesOk3XKlz-/pub?output=csv
+metadata: metadata-418
 # page generation settings [optional!]
 # [optional: only used if you need to tweak CB defaults or generate from more than one data file]
 # page_gen:
