@@ -11,7 +11,10 @@ Here's a paragraph with a [link](https://example.com).
 
 ## Test - Kayla's Entries 
 
-mediaartifact002
+{% include essay/feature/aside.html
+   objectid="demo_001"
+   text="This is my redo example" %}
+
 
 {% include essay/feature/image-gallery.html
    objectid="mediaartifact002;mediaartifact003;mediaartifact004" %}
