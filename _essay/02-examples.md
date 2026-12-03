@@ -11,7 +11,7 @@ part: Overview and Examples
 I deleted the text to test this all out. Again.
 
 {% include essay/feature/aside.html
-   objectid="artifact019"
+   objectid="kp-canon-90d.jpg"
    text="will this show up?" %}
 
 
