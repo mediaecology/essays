@@ -44,7 +44,7 @@ The **immersive layout** fills the full viewport with a pinned image. Panels flo
 
 The **sidecar layout** pins the image on the right at a smaller scale while text panels scroll on the left, instead of full-bleed over the image. Good for objects with multiple sides or facing pages.
 
-{% include essay/feature/scrolly-media.html objectid="demo_019" layout="sidecar" %}
+{% include essay/feature/scrolly-media.html objectid="artifact017" layout="sidecar" %}
 
 The front of an archival postcard, pinned on the right while this text scrolls on the left.
 
