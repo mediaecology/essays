@@ -13,7 +13,7 @@ Every `scrolly-media.html` animation, layout, and video variant, demonstrated li
 
 `animate="zoom-in"` zooms the image toward a point as you scroll through the panel. The zoom amount is directly proportional to scroll position — there is no timer.
 
-{% include essay/feature/scrolly-media.html objectid="demo_031" animate="zoom-in" %}
+{% include essay/feature/scrolly-media.html objectid="mediaartifact010" animate="zoom-in" %}
 
 Scroll through this panel slowly and watch the image zoom in. Fast scrolling zooms fast; pausing holds the image at whatever zoom level you've reached.
 
