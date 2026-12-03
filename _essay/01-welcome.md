@@ -9,51 +9,27 @@ This website is an experiment of our fall semester graduate seminar, with the of
 
 ## How the Site Operates
 
-***Built on*** [CollectionBuilder](https://collectionbuilder.github.io/), it enables you to create multimodal scholarly narratives, written in Markdown, that integrate primary sources, archival materials, and multimedia items directly into your texts.
-
-We adapted the Collection Builder essay template so that we may
-
-- **Reference collection items** using simple includes
-- Create **asides and margin notes** that link to primary sources {% include /essay/feature/aside.html text="Like this!" %}
-- **Publish your work for free** on GitHub
-- Generate **well-designed print and pdf outputs** using PagedJS.
-- **Choose from 8 accessible color/font themes** or create your own custom theme
-- Fashion the readers' experience through **scroll-based interactions and coordinated typography** {% include /essay/feature/aside.html text="Keep scrolling to see the next section magically appear!" %}
 
 {% include essay/new-section.html %}
 
-## How Does It Work?
+## How Are We Doing This? 
 
-CB-Essay operates on a **dual-collection model**:
+I don't know! 
 
-1. **Essay Collection** - Your narrative content lives in the `_essay/` folder as Markdown files
-2. **Object Collection** - Primary sources and items defined in a CSV metadata file
-
-The dual collection model lets you write ***with*** your collection of sources, allowing you to integrate references, images, documents, recordings, and videos seamlessly into your writing and into the web. 
 
 Just follow the plan, as detailed in the below image.{% include essay/feature/aside.html text="Below image credits: The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection, The New York Public Library. 'Group farm plan writing meeting. Weld County, Colorado' The New York Public Library Digital Collections. [https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003](https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003)" %}
 
-{% include essay/feature/image-gallery.html objectid="/objects/artifact001" caption="The tool is no more complicated than following this gentleman's instructions!" 
-title="Group farm plan writing meeting. Weld County, Colorado" source="The New York Public Library Digital Collections" sourcelink="https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003"
-alt="Group working on a farm plan writing project with man pointing at a complex plan written on a large sheet of paper at the front"%}
-
-
-## Who Should Use CB-Essay?
-
-If you're reading this, it's probably you! (Just make a copy of this repostory and drop your own content inside.) But yeah, it's meant for: 
-
-- **Digital humanists** creating annotated editions or critical apparatus
-- **Historians** presenting narrative alongside primary sources
-- **Educators** building interactive course readers
-- **Archivists** creating context around collections
-- **Writers** publishing long-form digital scholarship
-- **Students** looking to improve their knowledge of web and print design{% include essay/feature/aside.html caption="Even mounted forest rangers should use this tool!" objectid="demo_031"%}
-
+{% include essay/feature/image-gallery.html objectid="artifact003" caption="The tool tool tool " 
+title="title place holder source="The New York Public Library Digital Collections" sourcelink="https://archive.org/download/kp-developed-35mm/kp-segate-storage.JPG"
+alt="Seagate Harddrive"%}
 
 
 
 ## Trial Gallery
 
+
+{% include essay/feature/image-gallery.html
+   objectid="artifact003;artifact013;artifact025" %}
 
 
 
