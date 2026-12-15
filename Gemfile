@@ -11,11 +11,11 @@ gem 'ostruct'
 gem 'bigdecimal'
 
 # needed for Rake tasks
-group :rake do
-  gem 'rake'
-  gem 'csv'
-  gem 'fileutils'
-  gem 'mini_magick'
+gem 'rake'
+gem 'csv'
+gem 'fileutils'
+gem 'mini_magick'
+unless Gem.win_platform?
   gem 'image_optim'
   gem 'image_optim_pack'
 end
