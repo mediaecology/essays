@@ -15,6 +15,7 @@ gem 'rake'
 gem 'csv'
 gem 'fileutils'
 gem 'mini_magick'
-gem 'image_optim'
-gem 'image_optim_pack'
+unless Gem.win_platform?
+  gem 'image_optim'
+  gem 'image_optim_pack'
 end

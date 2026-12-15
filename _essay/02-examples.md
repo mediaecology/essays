@@ -1,34 +1,40 @@
 ---
-title: CB-Essay in the Wild
-order: 20
-byline: Various Authors
-part: Overview and Examples
+title: My First Essay - A copy paste from the demo
+order: 2
 ---
 
+## Introduction
 
-## Demonstration Sites
+This is my first essay using CB-Essay. I can write in **Markdown** with _formatting_.
 
-I deleted the text to test this all out. Again.
+Here's a paragraph with a [link](https://example.com).
+
 
 {% include essay/feature/aside.html
-   objectid="kp-canon-90d.jpg"
-   text="will this show up?" %}
+   objectid="mediaartifact003"
+   text="This is my redo example" %}
+
+   
+
+## Test - Kayla's Entries 
 
 
 
-## Next Steps
-
-Ready to get started? The remaining essays walk you through everything:
-
-- **[Get Started](03-get-started.html)** - Set up your first essay in 10 minutes
-- **[Extracting a Book from Project Gutenberg](035-gutenberg-extraction.html)** - Publish a public domain book in minutes
-- **[Essay Writing Features](04-essay-features.html)** - Learn and copy all available features
-- **[Publishing, Printing & Reading](06-publishing-reading.html)** - Print, search, deploy, and share your work
-
-Or jump straight to the [documentation]({{ '/docs.html' | relative_url }}) for reference guides.
+{% include essay/feature/image-gallery.html
+   objectid="mediaartifact002;mediaartifact003;mediaartifact004" %}
 
 
+## Another Section
 
+- Bullet points work
+- As expected<sup class="aside-ref"></sup><span class="aside">So do asides!
+</span>
 
+### Subsections too
 
+I can add blockquotes:
 
+{% include essay/feature/blockquote.html
+   quote="This is a quotation"
+   speaker="Someone Important" %}
+   

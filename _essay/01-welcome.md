@@ -10,7 +10,6 @@ This website is an experiment of our fall semester graduate seminar, with the of
 ## How the Site Operates
 
 
-{% include essay/new-section.html %}
 
 ## How Are We Doing This? 
 
