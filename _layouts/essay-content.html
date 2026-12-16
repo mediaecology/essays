@@ -21,6 +21,7 @@ custom-foot: essay/js/spotlight-media-handler.html;essay/js/essay-search-highlig
             {% unless has_title_header %}
             <h1 class="display-5 essay-main" id="page-title">{{ page.title }}</h1>
             {% endunless %}
+            {% if page.byline %}<p class="essay-main essay-byline">{{ page.byline }}</p>{% endif %}
 
             <div class="row my-4 step visible-step">
                 <div class="{% if content-width %}col-md-{{content-width}} {% else %}essay-main {% endif %}{% if content-indent %}offset-md-{{content-indent}} {% endif %}{% if font-size %}fs-{{font-size}} {% endif %}{{additional-content-styles }}">

@@ -25,3 +25,13 @@ footer h2 a {
 }
 
 
+
+// Author subtitle under essay titles (from the `byline` front matter)
+.essay-byline {
+  font-family: var(--cb-font-family-display, var(--cb-font-family-base, Georgia, serif));
+  font-size: 1.35rem;
+  font-style: italic;
+  margin-top: -0.25rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}

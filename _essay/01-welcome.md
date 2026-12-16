@@ -10,7 +10,6 @@ This website is an experiment of our fall semester graduate seminar, with the of
 ## How the Site Operates
 
 
-
 ## How Are We Doing This? 
 
 I don't know! 
@@ -19,25 +18,38 @@ I don't know!
 Just follow the plan, as detailed in the below image.
 
 
-{% include essay/feature/aside.html text="Below image credits: The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection, The New York Public Library. 'Group farm plan writing meeting. Weld County, Colorado' The New York Public Library Digital Collections. [https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003](https://digitalcollections.nypl.org/items/1b0a3fc0-1d42-0139-bac7-0242ac110003)" %}
+## The Assignment
+
+this will be info about what I asked of the seminar and how our ideas developed about the collection of such items
 
 
-{% include essay/feature/image-gallery.html
-objectid="artifact003"
-caption="The tool tool tool"
-title="title place holder"
-source="K. Piper"
-sourcelink="https://archive.org/download/kp-developed-35mm/kp-segate-storage.JPG"
-alt="Seagate Harddrive" %}
+## The Essays
+
+this is set up for each essay. I'll write this similar to how special issue of a journal previews each of the essays
 
 
-
-## Trial Gallery
-
-
-{% include essay/feature/image-gallery.html
-   objectid="artifact003;artifact013;artifact024" %}
+## How to Navigate
 
 
+1. Navigate...
+2. Click ....
+3. 
 
 
+### This is an example of a drop down / accordian 
+
+
+{% capture option_b %}
+hidden words
+
+{% endcapture %}
+
+{% capture option_c %}
+more hidden drop down words
+
+{% endcapture %}
+{% capture option_d %}
+
+{% endcapture %}
+
+{% include feature/accordion.html  title1="first option" text1=option_b title2="second option" text2=option_c title3="third option" text3=option_d %}
