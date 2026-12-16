@@ -36,7 +36,7 @@ alt="Seagate Harddrive" %}
 
 
 {% include essay/feature/image-gallery.html
-   objectid="artifact003;artifact013;artifact025" %}
+   objectid="artifact003;artifact013;artifact024" %}
 
 
 

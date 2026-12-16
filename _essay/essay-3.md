@@ -28,7 +28,7 @@ part: Essays
 
 [Body paragraph introducing a group of objects.]
 
-{% include essay/feature/image-gallery.html objectid="artifact021;artifact022;artifact023;artifact024" %}
+{% include essay/feature/image-gallery.html objectid="artifact021;artifact022;artifact024" %}
 
 [Paragraph discussing what the gallery shows.]
 
@@ -46,7 +46,7 @@ part: Essays
 
 **[Second panel.]** [The image changes to a new object as this panel scrolls into view.]
 
-{% include essay/feature/scrolly-step.html objectid="artifact025" position="center" text-background="dark" %}
+{% include essay/feature/scrolly-step.html objectid="artifact024" position="center" text-background="dark" %}
 
 **[Third panel.]** [A centered, dark card — good for a key point.]
 
