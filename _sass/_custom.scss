@@ -3,4 +3,25 @@
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
 
+/* Titles, buttons, and navigation use the theme's display font
+   (EB Garamond for lyre). Body copy stays in base-font-family (system-ui).
+   Follows whatever display-font-family is set in _data/theme.yml. */
+.navbar-brand,
+.essay-navbar,
+.essay-nav-btn,
+.offcanvas-title,
+.offcanvas .nav-link,
+.offcanvas a,
+.nav-link,
+.dropdown-item,
+.btn,
+.essay-scope-btn,
+.essay-sort-btn,
+.essay-scope-label,
+.essay-sort-label,
+.essay-toc-num,
+footer h2 a {
+    font-family: var(--cb-font-family-display, var(--cb-font-family-base, Georgia, serif));
+}
+
 

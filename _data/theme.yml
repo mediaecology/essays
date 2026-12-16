@@ -48,7 +48,7 @@ keyboard-essay-nav: true
 #          gregynog, ashendene, custom
 # ────────────────────────────────────────────────────────────────────────
 
-color-theme: idaho
+color-theme: lyre
 
 #### BUILT-IN THEMES (printing-history references)
 # idaho     — USDA, 1958 Douglas-fir cloth, gold stamp · dark green navbar · Spectral
@@ -105,10 +105,10 @@ aside-display-mode: auto
 
 base-font-size: 1.2em            # 1.2em – 1.4em recommended for long-form reading
 
-base-font-family: theme           # 'theme' | 'Georgia' | "'YourFont', Georgia, serif"
-display-font-family: theme        # 'theme' | 'Georgia' | "'YourFont', Georgia, serif"
+base-font-family: "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"   # body: device's own sans-serif, no download
+display-font-family: theme        # headings: theme font (EB Garamond for lyre)
 
-font-cdn:                         # only set if base/display-font-family is custom
+font-cdn:                         # blank — system font needs no download
 
 # Legacy color overrides — uncomment to override the theme's colors.
 # In most cases, leave these commented out and let `color-theme:` below
