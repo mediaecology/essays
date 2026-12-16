@@ -4,7 +4,7 @@ order: 1
 part: About
 ---
 
-This website is an experiment of our fall semester graduate seminar, with the official course catalog title as mediated communication. Intended as a seminar to broadly capture varying epistemological and methodological approaches to questions about communicative practices via mediated forms (namely, digital), the way I chose to go with the seminar is informed by cultural studies and media ecology. To examine mediated communication requires attention to defining, or rather, wading into the long existing discussions about, **media**, **medium**, and **mediated**. Our explorations are rooted in the classic cultural studies project of the keyword.
+This website is an experiment of our fall semester graduate seminar, with the official course catalog title as mediated communication. Intended as a seminar to broadly capture varying epistemological and methodological approaches to questions about communicative practices via mediated forms (namely, digital), the way I chose to go with the seminar is informed by cultural studies and media ecology. To examine mediated communication requires attention to defining, or rather, wading into the long existing discussions about, **media**, **medium**, and **mediated**. Our explorations are rooted in the classic cultural studies project of the keyword.{% include essay/feature/aside.html text="See the Keywords books and online essays [https://keywords.nyupress.org/](https://keywords.nyupress.org/)" %}
 
 The following two quotes steered how I facilitated the seminar: 
 

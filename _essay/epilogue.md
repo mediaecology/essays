@@ -33,50 +33,15 @@ Anthropic. (2026). *Claude* (Opus 5.5 version) [Large language model]. https://c
 
 ## References
 
+{% comment %}The reference list comes from _data/references.csv (columns: key, citation, section). Edit references there.{% endcomment %}
 ### Primary Set of Seminar Readings
 
-Barthes, R. (1981). Camera lucida: reflections on photography (R. Howard, Trans.; First American edition.). Hill and Wang.
-
-Bolter, J. D., & Grusin, R. A. (1999). Remediation: understanding new media. MIT Press.
-
-Carey, J. W. (1967). Harold Adams Innis and Marshall McLuhan. The Antioch Review, 27(1), 5–39. https://doi.org/10.2307/4610816
-
-Chivers Yochim, E., & Biddinger, M. (2008). ‘It kind of gives you that vintage feel’: vinyl records and the trope of death. Media, Culture & Society, 30(2), 183-195
-
-Doane, M. A. (2007). The Indexical and the Concept of Medium Specificity. differences 18(1), 128–152. doi: https://doi.org/10.1215/10407391-2006-025.
-
-Gitelman, L. (2006). Always Already New: Media, History, and the Data of Culture. MIT Press.
-
-Innis, H. A. (1951). The bias of communication. Toronto: University of Toronto Press.
-
-Magaudda, P., & Minniti, S. (2019). Retromedia-in-practice: A practice theory approach for rethinking old and new media technologies. Convergence: The International Journal of Research into New Media Technologies, 25(4), 673-693
-
-McLuhan, M. (1964). Understanding media. New York: Signet Books.
-
-Meyrowitz, J. (1994). Medium Theory. In D. Crowley & D. Mitchell (Eds.), Communication theory today (pp. 50-77); Cambridge, UK: Polity Press.
-
-Meyrowitz, J. (1998), Multiple media literacies. Journal of Communication, 48: 96-108.
-
-Peters, B. (2016). Digital. In B. Peters (Ed.), Digital Keywords: A Vocabulary of Information Society and Culture (pp. 93–108). Princeton University Press. https://doi.org/10.2307/j.ctvct0023.13
-
-Postman, N. (2006). Amusing ourselves to death: public discourse in the age of show business (20th anniversary edition.). Penguin Books.
-
-Slack, J. D., & Wise, J. M. (2005). Culture + technology: a primer. Peter Lang.
-
-Sontag, S. (2003). On photography. In D. Crowley & P. Heyer (Eds.), Communication in history: Technology, culture, society (pp. 166-170). Boston: Allyn & Bacon.
-
-Sterne, J. (2016). Analog. In B. Peters (Ed.), Digital Keywords: A Vocabulary of Information Society and Culture (pp. 31–44). Princeton University Press. https://doi.org/10.2307/j.ctvct0023.7
-
-Striphas, T. (2023). Algorithmic Culture Before the Internet. Columbia University Press.
+{% assign refs = site.data.references | where: "section", "Primary Set of Seminar Readings" %}{% for r in refs %}
+{{ r.citation }}
+{% endfor %}
 
 ### Additional Readings As We Formulated Themes
 
-Bolin, G. (2016). Passion and nostalgia in generational media experiences. European Journal of Cultural Studies, 19(3), 250–264. https://doi.org/10.1177/1367549415609327
-
-Frenneaux, R. (2025). Dead formats, living futures: Speculative nostalgia and the MiniDisc. New Media & Society, 0(0). https://doi.org/10.1177/14614448251404427
-
-Kember, S., & Zylinska, J. (2012). Life after new media: mediation as a vital process. MIT Press.
-
-Menke, M., & Schwarzenegger, C. (2019). On the relativity of old and new media: A lifeworld perspective. Convergence: The International Journal of Research into New Media Technologies, 25(4), 657-672. https://doi.org/10.1177/1354856519834480
-
-Ong, W. J. (1988). Orality and literacy: The technologizing of the word. New York: Methuen.
+{% assign refs = site.data.references | where: "section", "Additional Readings As We Formulated Themes" %}{% for r in refs %}
+{{ r.citation }}
+{% endfor %}
