@@ -27,8 +27,7 @@ Here's a paragraph with a [link](https://example.com).
 ## Another Section
 
 - Bullet points work
-- As expected<sup class="aside-ref"></sup><span class="aside">So do asides!
-</span>
+- As expected{% include essay/feature/aside.html text="So do asides!" %}
 
 ### Subsections too
 
