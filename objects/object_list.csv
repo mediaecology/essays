@@ -1,6 +1,17 @@
 filename,object_location,image_small,image_thumb
 210a.jpg,/objects/210a.jpg,/objects/small/210a_sm.jpg,/objects/thumbs/210a_th.jpg
 210b.jpg,/objects/210b.jpg,/objects/small/210b_sm.jpg,/objects/thumbs/210b_th.jpg
+artifact003.jpg,/objects/artifact003.jpg,/objects/small/artifact003_sm.jpg,/objects/thumbs/artifact003_th.jpg
+artifact004.jpg,/objects/artifact004.jpg,/objects/small/artifact004_sm.jpg,/objects/thumbs/artifact004_th.jpg
+artifact005.jpg,/objects/artifact005.jpg,/objects/small/artifact005_sm.jpg,/objects/thumbs/artifact005_th.jpg
+artifact006.jpg,/objects/artifact006.jpg,/objects/small/artifact006_sm.jpg,/objects/thumbs/artifact006_th.jpg
+artifact007.jpg,/objects/artifact007.jpg,/objects/small/artifact007_sm.jpg,/objects/thumbs/artifact007_th.jpg
+artifact008.jpg,/objects/artifact008.jpg,/objects/small/artifact008_sm.jpg,/objects/thumbs/artifact008_th.jpg
+artifact009.jpg,/objects/artifact009.jpg,/objects/small/artifact009_sm.jpg,/objects/thumbs/artifact009_th.jpg
+artifact010.jpg,/objects/artifact010.jpg,/objects/small/artifact010_sm.jpg,/objects/thumbs/artifact010_th.jpg
+artifact011.jpg,/objects/artifact011.jpg,/objects/small/artifact011_sm.jpg,/objects/thumbs/artifact011_th.jpg
+artifact012.jpg,/objects/artifact012.jpg,/objects/small/artifact012_sm.jpg,/objects/thumbs/artifact012_th.jpg
+artifact013.jpg,/objects/artifact013.jpg,/objects/small/artifact013_sm.jpg,/objects/thumbs/artifact013_th.jpg
 artifact043_01.jpg,/objects/artifact043_01.jpg,/objects/small/artifact043_01_sm.jpg,/objects/thumbs/artifact043_01_th.jpg
 artifact043_02.jpg,/objects/artifact043_02.jpg,/objects/small/artifact043_02_sm.jpg,/objects/thumbs/artifact043_02_th.jpg
 artifact043_03.jpg,/objects/artifact043_03.jpg,/objects/small/artifact043_03_sm.jpg,/objects/thumbs/artifact043_03_th.jpg
